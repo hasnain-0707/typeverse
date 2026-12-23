@@ -3613,9 +3613,9 @@ export default function App() {
             aria-label="Abdul Saboor (opens abdulsaboor.is-a.dev in a new tab)"
           >
             Abdul Saboor
-            {' - presented by '}
-            <a href="https://hasnain-nine.vercel.app/" target="_blank" rel="noreferrer">Hasnain</a>
           </a>
+          {' - presented by '}
+          <a href="https://hasnain-nine.vercel.app/" target="_blank" rel="noreferrer">Hasnain</a>
         </p>
         <div className={`chrome-top-left${chromeClass}`}>
           <div className="segmented action-toggle" role="group" aria-label={isCosmic ? 'System actions' : 'Garden actions'}>
