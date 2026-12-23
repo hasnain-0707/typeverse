@@ -3613,6 +3613,8 @@ export default function App() {
             aria-label="Abdul Saboor (opens abdulsaboor.is-a.dev in a new tab)"
           >
             Abdul Saboor
+            {' - presented by '}
+            <a href="https://hasnain-nine.vercel.app/" target="_blank" rel="noreferrer">Hasnain</a>
           </a>
         </p>
         <div className={`chrome-top-left${chromeClass}`}>
@@ -3688,7 +3690,7 @@ export default function App() {
               >
                 Help and shortcuts
               </button>
-              <p className="more-credit">typeverse by Abdul Saboor</p>
+              <p className="more-credit">typeverse by Abdul Saboor - presented by Hasnain</p>
             </div>
           )}
         </div>
