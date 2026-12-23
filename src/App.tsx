@@ -3605,17 +3605,7 @@ export default function App() {
         <>
         <div className="chrome-top">
         <p className={`project-credit${chromeClass}`}>
-          a project by{' '}
-          <a
-            href="https://abdulsaboor.is-a.dev"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Abdul Saboor (opens abdulsaboor.is-a.dev in a new tab)"
-          >
-            Abdul Saboor
-          </a>
-          {' - presented by '}
-          <a href="https://hasnain-nine.vercel.app/" target="_blank" rel="noreferrer">Hasnain</a>
+          a project by <span className="project-credit-name">Hasnain</span>
         </p>
         <div className={`chrome-top-left${chromeClass}`}>
           <div className="segmented action-toggle" role="group" aria-label={isCosmic ? 'System actions' : 'Garden actions'}>
@@ -3690,7 +3680,7 @@ export default function App() {
               >
                 Help and shortcuts
               </button>
-              <p className="more-credit">typeverse by Abdul Saboor - presented by Hasnain</p>
+              <p className="more-credit">typeverse by Hasnain</p>
             </div>
           )}
         </div>

@@ -3,13 +3,13 @@
 ![Typeverse Bloom and Cosmic artwork](public/og-image.png)
 
 
-**Live:** https://typeverse-hazel.vercel.app/ · Typeverse Hazel, living typography by [Abdul Saboor](https://abdulsaboor.is-a.dev).
+**Live:** https://typeverse-hazel.vercel.app/ · Typeverse Hazel, living typography by Hasnain.
 
 Try a look by slug: [Bloom](https://typeverse-hazel.vercel.app/bloom), [Cosmic](https://typeverse-hazel.vercel.app/cosmic), [Butter Crayon Minimal Cormorant](https://typeverse-hazel.vercel.app/bloom/butter/crayon/minimal/cormorant), [Void Nebula Poster](https://typeverse-hazel.vercel.app/cosmic/void-nebula/poster).
 
 **Type. Watch worlds grow.**
 
-Typeverse is a living-typography experience, a project by [Abdul Saboor](https://abdulsaboor.is-a.dev). Type a word or phrase and a generated world grows around the letters. Two worlds are live. **Bloom** grows one flat irregular rose species with broken contour arcs, plain buds, narrow lanceolate leaves, spiral tendrils, and a weaving runner vine that runs past the word edges, with a butterfly that perches, plays with a visitor, and leaves through the screen edge. **Cosmic** makes each letter a gravity anchor: a tilted orbit threads the glyph, banded and ringed planets, cratered moons and sparkle stars ride the rings, constellation spans join letter to letter, a minimal deep-space sky with a quiet Milky Way band and dust lane sits behind the systems, and a comet visitor crosses the stage. Both are grown deterministically around your text, and switching world transforms the same words live.
+Typeverse is a living-typography experience, a project by Hasnain. Type a word or phrase and a generated world grows around the letters. Two worlds are live. **Bloom** grows one flat irregular rose species with broken contour arcs, plain buds, narrow lanceolate leaves, spiral tendrils, and a weaving runner vine that runs past the word edges, with a butterfly that perches, plays with a visitor, and leaves through the screen edge. **Cosmic** makes each letter a gravity anchor: a tilted orbit threads the glyph, banded and ringed planets, cratered moons and sparkle stars ride the rings, constellation spans join letter to letter, a minimal deep-space sky with a quiet Milky Way band and dust lane sits behind the systems, and a comet visitor crosses the stage. Both are grown deterministically around your text, and switching world transforms the same words live.
 
 ## Try it
 

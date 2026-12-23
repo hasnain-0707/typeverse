@@ -135,7 +135,8 @@ describe('v98 slugs', () => {
     expect(html).toContain('application/ld+json');
     expect(html).toContain('"@type": "WebApplication"');
     expect(html).toContain('"@type": "WebSite"');
-    expect(html).toContain('https://abdulsaboor.is-a.dev');
+    expect(html).toContain('"name": "Hasnain"');
+    expect(html).not.toContain('abdulsaboor.is-a.dev');
     expect(html).toContain('<h1>Typeverse Hazel');
     expect(html).toContain('href="/bloom/butter"');
     expect(html).toContain('href="/poster"');

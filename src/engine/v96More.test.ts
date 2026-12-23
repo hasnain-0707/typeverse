@@ -4,14 +4,13 @@ import { describe, expect, it } from 'vitest';
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8');
 
 describe('v96 credit heading', () => {
-  it('shows a project by Abdul Saboor with the name linked home', () => {
+  it('shows the project credit without linking to a previous author profile', () => {
     const app = read('../App.tsx');
     expect(app).toContain('project-credit');
     expect(app).toContain('a project by');
-    expect(app).toContain('href="https://abdulsaboor.is-a.dev"');
-    expect(app).toContain('target="_blank"');
-    expect(app).toContain('rel="noreferrer"');
-    expect(app).toContain('Abdul Saboor');
+    expect(app).toContain('project-credit-name">Hasnain</span>');
+    expect(app).not.toContain('abdulsaboor.is-a.dev');
+    expect(app).not.toContain('Abdul Saboor');
     expect(app).not.toContain('typeverse by devjunex');
   });
 
@@ -35,9 +34,7 @@ describe('v96 credit heading', () => {
     const v96 = css.slice(css.indexOf('v96 credit heading'));
     expect(v96).toContain('flex: 1 0 100%;');
     expect(v96).toContain('"credit credit"');
-    expect(v96).toContain('.project-credit a::after');
-    expect(v96).toContain('inset: -6px -4px;');
-    expect(v96).toContain('.project-credit a:focus-visible');
+    expect(v96).toContain('.project-credit-name');
     expect(v96).toContain('.app[data-keyboard-open="true"] .project-credit { display: none; }');
   });
 
@@ -47,9 +44,10 @@ describe('v96 credit heading', () => {
     expect(app).toContain('Math.min(220, Math.max(114, viewBox.height * 0.28 + 30))');
   });
 
-  it('credits Abdul Saboor in README and metadata, bumps SW', () => {
-    expect(read('../../README.md')).toContain('a project by [Abdul Saboor](https://abdulsaboor.is-a.dev)');
-    expect(read('../../index.html')).toContain('content="Abdul Saboor"');
+  it('credits Hasnain in README and metadata, preserves the worker version', () => {
+    expect(read('../../README.md')).toContain('a project by Hasnain');
+    expect(read('../../index.html')).toContain('content="Hasnain"');
+    expect(read('../../index.html')).not.toContain('Abdul Saboor');
     expect(read('../../public/sw.js')).toContain("const CACHE = 'typeverse-v101';");
   });
 });

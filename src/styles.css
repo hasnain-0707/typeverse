@@ -3487,9 +3487,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   }
 }
 
-/* v96 credit heading: one quiet line above the chrome, name
-   linked home. It rides the chrome pop, so the preloader stage
-   stays blank, and it is stage chrome only, never artwork. */
+/* v96 credit heading: one quiet line above the chrome. It rides
+   the chrome pop, so the preloader stage stays blank, and it is
+   stage chrome only, never artwork. */
 .chrome-top {
   flex-wrap: wrap;
   row-gap: 4px;
@@ -3505,34 +3505,13 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   pointer-events: none;
   white-space: nowrap;
 }
-.project-credit a {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
+.project-credit-name {
   color: var(--ui-text);
   font-weight: 600;
   text-decoration: underline;
   text-decoration-color: color-mix(in srgb, var(--ui-text) 55%, transparent);
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
-  pointer-events: auto;
-  transition: text-decoration-color 160ms ease, text-decoration-thickness 160ms ease;
-}
-/* 44px tap target without fattening the heading row. */
-.project-credit a::after {
-  content: "";
-  position: absolute;
-  inset: -6px -4px;
-}
-.project-credit a:hover {
-  text-decoration-color: var(--ui-text);
-  text-decoration-thickness: 2px;
-}
-.project-credit a:focus-visible {
-  outline: 2px solid var(--ui-text);
-  outline-offset: 3px;
-  border-radius: 4px;
 }
 @media (max-width: 760px) {
   .chrome-top {
@@ -3547,14 +3526,10 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     grid-area: credit;
     font-size: 11.5px;
   }
-  .project-credit a { min-height: 30px; }
-  .project-credit a::after { inset: -7px -4px; }
 }
 @media (orientation: landscape) and (max-height: 500px) {
   .chrome-top { row-gap: 2px; }
   .project-credit { font-size: 11px; }
-  .project-credit a { min-height: 28px; }
-  .project-credit a::after { inset: -8px -4px; }
 }
 /* Keyboard open: credit yields its row to the stage, like the
    hint and typeface row, and returns when the keyboard closes. */

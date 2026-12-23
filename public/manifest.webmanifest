@@ -5,7 +5,7 @@
     "creativity",
     "design"
   ],
-  "description": "Typeverse (Typeverse Hazel) is living typography by Abdul Saboor: type a word and watch Bloom roses or Cosmic planets grow around it, then export a loop, still or vector.",
+  "description": "Typeverse (Typeverse Hazel) is living typography by Hasnain: type a word and watch Bloom roses or Cosmic planets grow around it, then export a loop, still or vector.",
   "display": "standalone",
   "icons": [
     {
@@ -40,7 +40,7 @@
     }
   ],
   "id": "/",
-  "name": "Typeverse: Living Typography by Abdul Saboor",
+  "name": "Typeverse: Living Typography by Hasnain",
   "orientation": "any",
   "scope": "/",
   "short_name": "Typeverse",
